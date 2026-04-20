@@ -279,7 +279,7 @@ socket.onmessage = (event) => {
   
   if (event.data === "") return;
 
-  // 🔥 Datos JSON del ESP32
+  // Datos JSON del ESP32
   const d = JSON.parse(event.data);
 
   document.getElementById('ssid').textContent = d.ssid;

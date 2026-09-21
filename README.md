@@ -54,7 +54,7 @@ WIFI_PANEL/
 
 # ⚙️ Configuración del proyecto
 
-## ✔ Instalar PlatformIO IDE
+## Instalar PlatformIO IDE
 
 1. Abre Visual Studio Code  
 2. Ve a la pestaña **Extensions**
